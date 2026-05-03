@@ -39,3 +39,4 @@ config-*.toml
 
 # Ignore macOS system files
 .DS_Store
+.idea
